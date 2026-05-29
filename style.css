@@ -1,0 +1,68 @@
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Typography */
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #004e92, #000428);
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header h1 { font-size: 1.6rem; }
+.nav a {
+    color: #e0e0e0;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: 500;
+}
+.nav a:hover { color: #fff; }
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+/* Card component */
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    padding: 1.2rem;
+    overflow: hidden;
+}
+.card h2 { margin-bottom: 0.8rem; font-size: 1.2rem; color: #004e92; }
+
+/* KPI styling */
+#kpi { font-size: 2rem; font-weight: 600; color: #006400; }
+
+/* Lists */
+ul { list-style: none; }
+li { padding: 0.3rem 0; }
+
+/* Footer */
+.footer { text-align: center; padding: 1rem; font-size: 0.9rem; color: #666; }
+
+/* Canvas placeholder */
+#siteMap {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #eaeff5;
+}
